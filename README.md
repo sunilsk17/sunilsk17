@@ -50,13 +50,13 @@
 - **[Beyond Uniformity in Combinatorial Streams: Sparsity-Adaptive and Adversarially Robust Oracles for MAX-CUT Approximation](https://doi.org/10.1109/iccvbic71195.2026.11688312)** — ICCVBIC 2026
 - **[Hardware-Aware Spectral Sparsification for Efficient GNN Training under Memory Constraints](https://doi.org/10.1109/iccnct68477.2026.11590409)** — ICCNCT 2026
 
-Full list on the [portfolio](https://sunilsk17.github.io/#publications) and [Google Scholar](https://scholar.google.com/citations?user=nttuj54AAAAJ&hl=en).
+Full list on the [portfolio](https://sunilsk17.github.io/publications.html) and [Google Scholar](https://scholar.google.com/citations?user=nttuj54AAAAJ&hl=en).
 
 ---
 
 ### Projects
 
-**[LatentTokenGuard](https://github.com/sunilsk17/LatentTokenGuard)** — Training-free detection of hallucinated objects in VLM captions from the model's own hidden states (top-k cosine between object and image tokens), with no extra forward pass. Found that caption position alone predicts hallucination (up to 84 AUROC) and built a position-controlled benchmark on LLaVA-1.5-7B/13B and Qwen2.5-VL-7B: 79.7 / 78.7 / 82.8 AUROC within position bins, the best single training-free score on all three, against 6 baselines incl. GLSim (NeurIPS 2025).
+**[LatentTokenGuard](https://github.com/sunilsk17/LatentTokenGuard)** — Training-free detection of hallucinated objects in VLM captions from the model's own hidden states (top-k cosine between object and image tokens), with no extra forward pass. Found that caption position alone predicts hallucination (up to 84 AUROC) and built a position-controlled benchmark on LLaVA-1.5-7B/13B and Qwen2.5-VL-7B: 79.7 / 78.7 / 82.8 AUROC within position bins, the best single training-free score on all three, against 6 baselines incl. GLSim (Park and Li, NeurIPS 2025).
 
 **[mlx-spectral-gnn](https://github.com/sunilsk17/mlx-spectral-gnn)** — Hardware-aware spectral graph sparsification. Prunes structurally redundant edges using spectral distances from the graph Laplacian instead of random DropEdge. Zero-copy CPU↔GPU via unified memory. Stays within 2–3 points of the full graph at 30% sparsity on Cora and Citeseer, with lower variance than DropEdge.
 
