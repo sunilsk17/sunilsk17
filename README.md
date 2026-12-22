@@ -13,7 +13,7 @@
 - 🎓 &nbsp;BE Computer Science and Engineering, College of Engineering Guindy, Anna University (CGPA 9.21/10)
 - 🔬 &nbsp;Research: reliable and efficient AI systems — hallucination detection in VLMs/LLMs, continual learning on small models, streaming & learning-augmented algorithms
 - 🌐 &nbsp;[Portfolio](https://sunilsk17.github.io) · [CV](https://sunilsk17.github.io/cv.pdf) · [Google Scholar](https://scholar.google.com/citations?user=nttuj54AAAAJ&hl=en)
-- ⛰️ &nbsp;Off hours: monsoon treks in the Western Ghats (Kudremukh, Kodachadri)
+- ⛰️ &nbsp;Off hours: monsoon treks in the Western Ghats
 
 ---
 
